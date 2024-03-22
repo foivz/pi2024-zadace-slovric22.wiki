@@ -89,3 +89,102 @@ Izmjene sustava mogu se dogoditi u slučaju nezadovoljstva studenata nekim od je
 
 ## **2.6 Ostalo** 
 Dodatni aspekti sustava nisu predviđeni.
+
+# **3.FUNKCIONALNI ZAHTJEVI**
+|**Identifikator**| **FZ-1** |
+|-------------|------------|
+|**Zahtjev**|Sustav će omogućiti pristup samo studentima koji imaju ostvarene preduvjete. | 
+|**Obrazloženje**|"RiziBizi" mogu koristiti samo studenti koji imaju prava na korištenje menze kako ostatak studenata pa čak i građana ne bi mogli zloupotrebljavati funkcije programa, a te podatke dohvaća iz Srca i Studomata.|
+|**Način provjere**|Prijava studenata preko korisničkog računa koji je zadovoljio sve preduvjete treba rezultirati uspješnom prijavom dok prijava pomoću korisničkog računa koji te uvjete ne ispunjava treba rezultirati greškom i vraćanjem na stranicu za registraciju.|
+|**Prioritet [1-5]**|1|
+|**Izvor/Porijeklo**|SCVZ|
+
+|**Identifikator**| **FZ-2** |
+|-------------|------------|
+|**Zahtjev**|Sustav će omogućiti stvaranje narudžbe. | 
+|**Obrazloženje**|Studenti prijavljeni u "RiziBizi" moraju imati mogućnost unijeti narudžbe u vrijeme koje je predviđeno za iste. Student bira jedan od ponuđenih menija te unosi broj X-ice kako bi se narudžba mogla identificirati.|
+|**Način provjere**|Student unosi narudžbu u "RiziBizi" te radnik menze provjerava je li narudžba stigla, a u slučaju potvrdnog odgovora radnik dalje potvrđuje identitet studenta pomoću broja X-ice.|
+|**Prioritet [1-5]**|1|
+|**Izvor/Porijeklo**|SCVZ|
+
+|**Identifikator**| **FZ-3** |
+|-------------|------------|
+|**Zahtjev**|Sustav će omogućiti pregled povijesti zadnjih deset narudžbi studenta. | 
+|**Obrazloženje**|"RiziBizi" treba biti u mogućnosti pohraniti posljednjih deset narudžbi pojedinog studenta. Na zahtjev studenta "RiziBizi" ispisuje deset posljednjih pohranjenih narudžbi.|
+|**Način provjere**|Student zapisuje deset narudžbi te traži od "RiziBizi"-a da ispiše te narudžbe. Sustav je funkcionalan ako je ispis istinit.|
+|**Prioritet [1-5]**|3|
+|**Izvor/Porijeklo**|SCVZ|
+
+|**Identifikator**| **FZ-4** |
+|-------------|------------|
+|**Zahtjev**|Sustav će omogućiti prikaz prosječnog tjednog broja obroka. | 
+|**Obrazloženje**|"RiziBizi" na zahtjev studenta prikazuje statistički prikaz prosjeka tjednog broja obroka pomoću kojeg student može pratiti količinu unosa hrane po tjednoj bazi.|
+|**Način provjere**|Student u tjednu kupi x broj obroka te se taj broj dijeli sa sedam. Ako je računica točna sustav je funkcionalan.|
+|**Prioritet [1-5]**|4|
+|**Izvor/Porijeklo**|SCVZ|
+
+|**Identifikator**| **FZ-5** |
+|-------------|------------|
+|**Zahtjev**|Sustav će omogućiti unos recenzije. | 
+|**Obrazloženje**|"RiziBizi" treba imati poseban sustav za recenzije u kojem student ima mogućnost ocijeniti jelo po okusu i količini. Osim ocjene (1-5) student može ostaviti komentar ispod recenzije.|
+|**Način provjere**|Student ostavlja recenziju pod odabranim jelom. Recenzija treba biti točno ispisana i ispod pravilnog jela kako bi sustav bio funkcionalan.|
+|**Prioritet [1-5]**|2|
+|**Izvor/Porijeklo**|SCVZ|
+
+|**Identifikator**| **FZ-6** |
+|-------------|------------|
+|**Zahtjev**|Sustav će omogućiti ispis broja X-ice. | 
+|**Obrazloženje**|S obzirom kako se broj X-ice vrlo rijetko koristi jer je u većini slučajeva on automatiziran, velika olakšica studentima bio bi ispis broja X-ice. Na zahtjev studenta "RiziBizi" ispisuje traženi broj.|
+|**Način provjere**|Student traži ispis broja X-ice te ispisani broj mora odgovarati broju na X-ici kako bi sustav bio funkcionalan.|
+|**Prioritet [1-5]**|5|
+|**Izvor/Porijeklo**|SCVZ|
+
+|**Identifikator**| **FZ-7** |
+|-------------|------------|
+|**Zahtjev**|Sustav će omogućiti prikaz najčešćih narudžbi jednog studenta. | 
+|**Obrazloženje**|"RiziBizi" na zahtjev studenta ispisuje postotak ušestalosti naručivanja određenih obroka poredanih od najučestalijih prema najrjeđem.|
+|**Način provjere**|Student naruči deset obroka od kojih je pet istih (npr. meni_bečki) dok je ostalih pet svaki različit. Ako je računica dobra i dobro prikazana u postotcima tada je sustav funkcionalan.|
+|**Prioritet [1-5]**|4|
+|**Izvor/Porijeklo**|SCVZ|
+
+|**Identifikator**| **FZ-8** |
+|-------------|------------|
+|**Zahtjev**|Sustav će omogućiti ispis izvještaja najpopularnijih obroka. | 
+|**Obrazloženje**|"RiziBizi" na zahtjev SCVZ-a mora ispisati popis sa svim obrocima koji su prodani poredanih od najpopularnijih do najnepopularnijih s njihovom količinom.|
+|**Način provjere**|Radnik provjerava broj prodanih obroka te ako potvrdi popis koji sustav ispiše onda je on funkcionalan.|
+|**Prioritet [1-5]**|2|
+|**Izvor/Porijeklo**|SCVZ|
+
+|**Identifikator**| **FZ-9** |
+|-------------|------------|
+|**Zahtjev**|Sustav će omogućiti automatsko brisanje jela iz ponude ako ne zadovoljavaju određene uvjete. | 
+|**Obrazloženje**|"RiziBizi" treba prepoznati koja jela imaju previše negativnih ocjena te ista automatski izbrisati iz ponude. Također će ograničiti broj narudžbi nekog jela tako da ako to jelo ima više od određenih x broja narudžbi tada "RiziBizi" onemogućava daljnje narudžbe toga jela.|
+|**Način provjere**|Neko jelo ocijenimo negativnom ocjenom x puta koliko je taj x određen. Ako se jelo izbriše taj dio sustava je funkcionalan. SCVZ odredi granicu na narudžbe jednog jela te naručimo više od dozvoljenog broja. Ako sustav ograniči i ne dopusti narudžbu onda je taj dio sustava funkcionalan. |
+|**Prioritet [1-5]**|1|
+|**Izvor/Porijeklo**|SCVZ|
+
+## **3.1 Dinamika realizacije zahtjeva (engl. Apportioning of requirements)**
+U inicijalnoj verziji softvera bit će potpuno realizirani svi zahtjevi s prioritetima 1, 2 i 3 dok će ostali zahtjevi biti djelomično odrađeni s prostorom za popravkama i nadogradnjama na iste.
+
+# **4. NEFUNKCIONALNI ZAHTJEVI** 
+## **4.1. Izgled softvera**
+**NFZ-1** - Sustav će se koristiti grafičkim sučeljem.
+
+## **4.2. Upotrebljivost softvera**
+**NFZ-2** -¸Sustav će koristiti automatsku dopunu riječi kako bi se proces ubrzao.
+**NFZ-3** - Sustav će koristiti slike obroka kako bi se rad slabovidnim olakšao.
+
+## **4.3 Performanse softvera**
+**NFZ-4** - Sustav će biti otključan samo za radno vrijeme menze.
+
+##**4.4 Izvođenje softvera i okruženje**
+**NFZ-5** - Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom.
+
+##**4.5 Sigurnost i privatnost**
+**NFZ-6** - Sustav će omogućiti prijavu samo studentima koji su ispunili preduvjete korištenja sustava.
+
+##**NFZ-6 Ostalo**
+Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
+
+#**5. SKICE ZASLONA**
+
