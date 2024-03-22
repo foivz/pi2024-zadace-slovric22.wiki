@@ -192,4 +192,5 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 ![Pi1](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/691ee2bc-318f-4c3c-a168-12839d9a287d)
 
 ## **5.2 Skica izvještaja najpopularnijih jela**
-![Pi2](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/e893fe8a-2d4f-46b7-b494-dbfddc565cfa)
+![Pi2 (1)](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/1cc07cba-bddb-4ed3-b1cf-fa1799b9ee77)
+
