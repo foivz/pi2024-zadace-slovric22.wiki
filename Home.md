@@ -171,20 +171,25 @@ U inicijalnoj verziji softvera bit će potpuno realizirani svi zahtjevi s priori
 **NFZ-1** - Sustav će se koristiti grafičkim sučeljem.
 
 ## **4.2. Upotrebljivost softvera**
-**NFZ-2** -¸Sustav će koristiti automatsku dopunu riječi kako bi se proces ubrzao.
+**NFZ-2** - Sustav će koristiti automatsku dopunu riječi kako bi se proces ubrzao.
+
 **NFZ-3** - Sustav će koristiti slike obroka kako bi se rad slabovidnim olakšao.
 
-## **4.3 Performanse softvera**
+##  **4.3 Performanse softvera**
 **NFZ-4** - Sustav će biti otključan samo za radno vrijeme menze.
 
-##**4.4 Izvođenje softvera i okruženje**
+##  **4.4 Izvođenje softvera i okruženje**
 **NFZ-5** - Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom.
 
-##**4.5 Sigurnost i privatnost**
+## **4.5 Sigurnost i privatnost**
 **NFZ-6** - Sustav će omogućiti prijavu samo studentima koji su ispunili preduvjete korištenja sustava.
 
-##**NFZ-6 Ostalo**
+## **4.6 Ostalo**
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 
-#**5. SKICE ZASLONA**
+# **5. SKICE ZASLONA**
+## **5.1.Skica zaslona za prijavu u sustav**
+![Pi1](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/691ee2bc-318f-4c3c-a168-12839d9a287d)
 
+## **5.2 Skica izvještaja najpopularnijih jela**
+![Pi2](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/e893fe8a-2d4f-46b7-b494-dbfddc565cfa)
