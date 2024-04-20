@@ -14,7 +14,7 @@ Kako bi student mogao ocijeniti jelo pomoću aplikacije mora biti ispunjen predu
 
 Neke od dodatnih funkcija su ispis broja X-ice (s obzirom kako se broj X-ice vrlo rijetko koristi jer je u većini slučajeva on automatiziran, velika olakšica studentima bio bi ispis broja X-ice, na zahtjev studenta "RiziBizi" ispisuje traženi broj), prikaz čestih narudžbi ("RiziBizi" na zahtjev studenta ispisuje postotak učestalosti naručivanja određenih obroka poredanih od najučestalijih prema najrjeđem) i prikaz broja obroka ("RiziBizi" na zahtjev studenta prikazuje statistički prikaz prosjeka tjednog broja obroka pomoću kojeg student može pratiti količinu unosa hrane po tjednoj bazi).
 
-Slučajevi koji će biti detaljnije obrađene su _Stvaranje recenzije_ i _Generiranje prikaza čestih narudžbi_.
+Slučajevi koji će biti detaljnije obrađene su _Stvaranje recenzije_ i _Generiranje pregleda povijesti zadnjih deset narudžbi studenta_.
 
 ## **2.2 Specifikacija slučaja korištenja _Stvaranje recenzije_**
 ### **2.2.1 Detaljna specifikacija _Stvaranje recenzije_**
@@ -161,4 +161,28 @@ Dijagram aktivnosti za brisanje recenzije:
 
 
 Student odabire recenziju koju želi izbrisati iz sustava uz biranje opcije brisanja. Sustav dohvaća podatke odabrane recenzije te prikazuje upit o potvrdi brisanja. Student pregledava odabranu recenziju te potvrđuje brisanje (sustav uklanja recenziju i zatvara formu) ili odustaje od brisanja (sustav zatvara formu).
+
+### **2.2.5 Dijagram klasa _Stvaranje recenzije_**
+
+![Klase](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/e65edea4-94b6-4b9e-bd63-30ba43ae1893)
+
+
+## **2.3 Specifikacija slučaja korištenja _Generiranje pregleda povijesti zadnjih deset narudžbi studenta_**
+
+### **2.3.1 Detaljna specifikacija _Generiranje pregleda povijesti zadnjih deset narudžbi studenta_**
+
+Opis slučaja korištenja _Generiranje pregleda povijesti zadnjih deset narudžbi studenta_:
+
+| **Naziv** | **Opis** |
+|------------------------|------------------------|
+| Naziv | Generiranje pregleda povijesti zadnjih deset narudžbi studenta |
+| Funkcija | "RiziBizi" treba biti u mogućnosti pohraniti posljednjih deset narudžbi pojedinog studenta. Na zahtjev studenta "RiziBizi" ispisuje deset posljednjih pohranjenih narudžbi. |
+| Sudionici | Studenti. |
+| Okidači | Student želi uvid u deset posljednjih narudžbi radi praćenja ishrane. |
+| Preduvjet | Student treba biti prijavljen u sustav. |
+| Stanje sustava nakon uspješnog izvršenja | Student ima uvid u pregled deset posljednjih narudžbi koje "RiziBizi" generira. |
+| Iznimke | Iznimke nema s obzirom da se generira samo ispis tj. pregled. |
+| Stanje sustava nakon pojave iznimke | Stanje je isto kao i kod uspješnog izvršenja. |
+| Standardni proces | (1) Student odabire opciju generiranja pregleda narudžbi. <br> (2) Sustav prikazuje pregled. |
+| Alternativni procesi | Kao i standardni procesi. |
 
