@@ -63,3 +63,20 @@ Opis slučaja korištenja _Stvaranje recenzije - ažuriranje recenzije:_
 |Stanje sustava nakon pojave iznimke | Recenzija nije ažurirana. |
 | Standarni proces | (1) Student odabire jelo čiju recenziju planira mijenjati.<br> (2)"RiziBizi" sprema odabrano jelo. <br> (3) Student otvara obrazac za ažuriranje recenzije. <br> (4)"RiziBizi" prikazuje obrazac za ažuriranje recenzije.<br>(5)"RiziBizi" prikazuje recenziju odabranog jela. <br> (6) Student mijenja recenziju.<br>(7)"RiziBizi" prikazuje promjene recenzije. <br> (8)"RiziBizi" provjerava ispravnost ažuriranja. <br> (9) Student potvrđuje promjene. <br> (10)"RiziBizi" pohranjuje nove recenzije. <br>(11)"RiziBizi" zatvara obrazac za ažuriranje recenzije.<br> (12)"RiziBizi" prikazuje potvrdu o uspješnom ažuriranju recenzije.  |
 |Alternativni procesi| **(1)** <br> (1-5) Kao i standarni. <br>(6*) Student upisuje istu recenziju kao što je bila i prethodna za isto jelo. <br> (7*) "RiziBizi" vraća poruku greške. <br> (6-12) Kao i standardni proces (uz uvjet ispravnog unosa podataka). <br> **(2)** <br> (1-8) Kao i standardni proces. <br> (9*) Student odustaje od spremanja ažurirane recenzije. <br> (10-12)"RiziBizi" zatvara obrazac bez spremanja podataka. |
+
+Opsi slučaja korištenja _Stvaranje recenzije - brisanje recenzije:_
+
+| **Naziv** | **Opis** |
+|------------------------------|---------------------------------|
+| Naziv | Brisanje recenzije iz sustava. |
+| Funkcija | Student ulazi u svoje recenzije te bira recenziju koju želi izbrisati. Nakon brisanja recenzija više nije vidljiva u sustavu. |
+| Sudionici | Studenti. |
+| Okidači | Student želi obrisati neku od svojih recenzija. |
+| Preduvjet | Student mora biti prijavljen u sustav te mora imati barem jednu recenziju u sutavu. |
+| Stanje sustava nakon uspješnog izvršenja | Izbrisana recenzija ne postoji u sustavu. |
+| Iznimke | Ne postoji niti jedna recenzija studenta u sustavu. |
+| Stanje sustava nakon pojave iznimke | Nijedna recenzija nije izbrisana. |
+| Standardni procesi | (1) Student bira recenziju koju želi izbrisati. <br> (2)"RiziBizi" sprema odabranu recenziju.<br> (3) Student bira opciju brisanja recenzije.<br>(4)"RiziBizi" prikazuje upit o brisanju recenzije.<br>(5)"RiziBizi" prikazuje podatke odabrane recenzije. <br> (6) Student potvrđuje brisanje odabrane recenzije.<br>(7)"RiziBizi" briše recenziju.<br>(8) Sustav zatvara upit o brisanju recenzije.<br>(9)"RiziBizi" prikazuje potvrdu o uspješnom brisanju recenzije. |
+| Alternativni procesi | **(1)**<br>(1-5) Kao i standardni proces.<br>(6*) Student odustaje od brisanja recenzije.<br>(7-9) "RiziBizi" zatvara upit o brisanju recenzije bez brisanja podataka iz baze. |
+
+### **2.2.2 Skice ekrana uključenih u _Stvaranje recenzije_**
