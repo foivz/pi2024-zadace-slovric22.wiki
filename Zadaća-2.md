@@ -105,4 +105,15 @@ Popup za uspješno brisanje recenzije:
 ![Z22 (5)](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/ed4f4c06-b330-4079-afd2-58b8d6c30030)
 
 
+### **2.2.3 Dijagram slijeda _Stvaranje recenzije_**
+
+Dijagram slijeda za unos nove recenzije u "RiziBizi":
+
+![Sequence Diagram1](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/b66f973b-e3a8-4b00-8cbd-070c5c504107)
+
+
+Na dijagramu možemo vidjeti kako interakcija počinje tako da student odabere opciju unosa nove recenzije. Nakon odabira te opcije sustav mu prikazuje formu gdje se unose podaci nove recenzije. Student unosi podatke te ih "RiziBizi" dohvaća nakon čega uspostavlja vezu s bazom gdje će izvršiti upit s kojim ispituje prisutnost recenzija s unesenim podacima u bazi. Ukoliko takav zapis postoji vraća se poruka neuspješnog dodavanja recenzije. U suprotnom slučaju kreira se nova instanca recenzije koja će biti spremljena u bazu podataka ako student ne odustane od dodavanja recenzije. Nakon toga sustav zatvara vezu s bazom podataka. U slučaju odustajanja forma unosa se zatvara, dok se u slučaju potvrde dodavanja recenzija sprema u bazu i vraća se poruka o uspješnom dodavanju nove recenzije.
+
+Dijagram slijeda za pregled recenzija u sustavu:
+
 
