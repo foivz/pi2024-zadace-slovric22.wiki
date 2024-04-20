@@ -186,3 +186,27 @@ Opis slučaja korištenja _Generiranje pregleda povijesti zadnjih deset narudžb
 | Standardni proces | (1) Student odabire opciju generiranja pregleda narudžbi. <br> (2) Sustav prikazuje pregled. |
 | Alternativni procesi | Kao i standardni procesi. |
 
+### **2.3.2 Skice ekrana za _Generiranje pregleda povijesti zadnjih deset narudžbi studenta_**
+
+Skica zaslona za zahtjev ispisa pregleda: 
+
+![Skica2](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/f66eea16-537c-451f-ba68-29c8a885e04d)
+
+Skica zaslona generiranog pregleda: 
+
+![Skica2 1](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/0794ef89-1f9c-49e2-924a-2cd5f4ee831f)
+
+### **2.3.3 Dijagram slijeda za _Generiranje pregleda povijesti zadnjih deset narudžbi studenta_**
+
+![Pregled2](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/cd7c243b-8acf-4259-b558-d6b784e35309)
+
+Biranjem opcije generiranja pregleda posljednjih deset narudžbi sustav odgovara na zahtjev tako što iz repozitorija narudžbi povlači sa sobom zadnjih deset te tu poruku prenosi studentu.
+
+### **Dijagram aktivnosti za _Generiranje pregleda povijesti zadnjih deset narudžbi studenta_**
+
+![AktivnostA](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/e0526c22-6bab-4ac6-9bf2-b5abe3cd4041)
+
+Student bira opciju generiranja pregleda. Nakon odabira pojavljuje popup prozor koji pita studenta je li siguran da želi pregled narudžbi. Ako student odgovori negativno forma se zatvara i pregled se ne generira, a ako odgovori pozitivno pregled se ispisuje i forma zatvara.
+
+### **2.3.5 Dijagram klasa za _Generiranje pregleda povijesti zadnjih deset narudžbi studenta_**
+
