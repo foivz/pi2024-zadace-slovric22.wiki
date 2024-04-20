@@ -80,3 +80,8 @@ Opsi slučaja korištenja _Stvaranje recenzije - brisanje recenzije:_
 | Alternativni procesi | **(1)**<br>(1-5) Kao i standardni proces.<br>(6*) Student odustaje od brisanja recenzije.<br>(7-9) "RiziBizi" zatvara upit o brisanju recenzije bez brisanja podataka iz baze. |
 
 ### **2.2.2 Skice ekrana uključenih u _Stvaranje recenzije_**
+
+Skica zaslona za pregled recenzija studenta:
+
+![Z2 (1)](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/fadbe55f-9f5a-4963-a7de-8a8558c08ab5)
+
