@@ -116,4 +116,11 @@ Na dijagramu možemo vidjeti kako interakcija počinje tako da student odabere o
 
 Dijagram slijeda za pregled recenzija u sustavu:
 
+![Pregled](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/fdcaffdd-d7ea-4dd6-a9bd-4cf69440fffb)
+
+Nakon što student odabere opciju pregleda recenzija "RiziBizi" mora dohvatiti sve recenzije uspostavljajući vezu s bazom podataka i stvaranjem instance liste recenzija u koju će pohraniti recenzije nakon čega će se zatvoriti veza s bazom. Student ima i mogućnost pretrage recenzije po nazivu. U tom slučaju sustav mora izvršit pretragu nad kreiranom listom recenzija preko ranije uspostavljene veze koristeći se metodom pronadiRecenziju(podaci) s unesenim podacima kao parametrima. U slučaju da recenzija s traženim podacima ne postoji sustav vraća poruku greške dok se u suprotnom slučaju prikazuje tražena recenzija.
+
+Dijagram slijeda za ažuriranje recenzije u sustavu:
+
+
 
