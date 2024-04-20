@@ -134,3 +134,31 @@ Kod brisanja recenzije iz sustava Student prvo bira recenziju koju želi uklonit
 
 
 ### **2.2.4 Dijagram aktivnosti _Stvaranje recenzije_**
+
+Dijagram aktivnosti za unos recenzije:
+
+![UnosA](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/92216c15-6985-4869-96ac-80d831e9a6b5)
+
+Nakon što student otvori formu za unos sustav mu prikazuje istu nakon čega student unosi podatke recenzije. Sustav prikazuje unesene podatke i provjerava ih. Ukoliko su podaci neispravno uneseni sustav obavještava studenta koji onda ispravlja unos. U slučaju da je unos ispravan student pregledava unesene podatke te može potvrditi unos (sustav sprema recenziju u BP i zatvara formu) ili odustati od unosa (sustav zatvara formu).
+
+Dijagram aktivnosti za pregled recenzije:
+
+
+![PregledA](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/b8554a37-f1fa-4b1b-bffb-8d170235bca7)
+
+Student bira opciju prikaza recenzije nakon čega "RiziBizi" dohvaća i prikazuje recenzije. Nakon toga student može pretraživati recenzije unosom podataka recenzija i potvrdom pretrage. Sustav zatim dohvaća traženu recenziju te ukoliko ona nije prisutna u BP "RiziBizi" vraća poruku pogreške. Ako je prisutna U BP sustav prikazuje podatke recenzije te zatvara formu na zahtjev.
+
+Dijagram aktivnosti za ažuriranje recenzije:
+
+
+![AžuriranjeA](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/668f4169-788d-40fd-b734-56b1f56ba248)
+
+Nakon odabira recenzije student bira opciju ažuriranja. Sustav dohvaća odabranu recenziju i prikazuje obrazac za ažuriranje. Student unosi potrebne izmjene, a sustav mu prikazuje napravljene promjene i provjerava njihovu ispravnost. U slučaju neispravnog unos sustav vraća odgovarajuću obavijest te student ponavlja unos. Ako je unos ispravan student pregledava unesene podatke te može potvrditi promjene (sustav sprema recenziju u BP i zatvara formu) ili odustati od promjena (sustav zatvara formu).
+
+Dijagram aktivnosti za brisanje recenzije:
+
+![BrisanjeA](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/471ca7eb-0695-42b1-a4c6-ed4eefabb99f)
+
+
+Student odabire recenziju koju želi izbrisati iz sustava uz biranje opcije brisanja. Sustav dohvaća podatke odabrane recenzije te prikazuje upit o potvrdi brisanja. Student pregledava odabranu recenziju te potvrđuje brisanje (sustav uklanja recenziju i zatvara formu) ili odustaje od brisanja (sustav zatvara formu).
+
