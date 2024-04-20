@@ -85,3 +85,24 @@ Skica zaslona za pregled recenzija studenta:
 
 ![Z2 (1)](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/fadbe55f-9f5a-4963-a7de-8a8558c08ab5)
 
+
+Skica zaslona za unos nove recenzije:
+
+![Z22 (1)](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/f0535a81-50af-420a-98ee-2862840065ba)
+
+
+Popup za uspješan unos recenzije:
+
+![Z22 (2)](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/4137facb-4050-431c-a911-bb4bcaaa6388)
+
+Skica zaslona za brisanje recenzije: 
+
+![Z22 (4)](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/ce539140-44e1-482a-9122-0e140f84e55a)
+
+
+Popup za uspješno brisanje recenzije:
+
+![Z22 (5)](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/ed4f4c06-b330-4079-afd2-58b8d6c30030)
+
+
+
