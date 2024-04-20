@@ -122,5 +122,15 @@ Nakon što student odabere opciju pregleda recenzija "RiziBizi" mora dohvatiti s
 
 Dijagram slijeda za ažuriranje recenzije u sustavu:
 
+![Ažuriranje](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/5f711572-5285-4ff2-a885-3eeb0e8ab2fa)
+
+Kada student želi izmijeniti podatke odabrane recenzije bira opciju "Ažuriraj recenziju" nakon odabira recenzije za koju želi izmijeniti podatke. Sustav prvo mora provjeriti sve promjene u slučaju nepotpunosti odnosno neispravnosti unosa ažuriranih podataka. Student ima opciju odustajanja od spremanja napravljenih izmjena te u tom slučaju sustav zatvara formu. Ako se student odluči za spremanje promjena "RiziBizi" će uspostaviti vezu s bazom podataka, stvoriti novu instancu recenzije s podacima odabrane recenzije u kojoj će ažurirati podatke metodom setAttributes(podaci). Sustav odabrane recenzije, sukladno zatraženim promjenama, ažurira u bazi nakon čega se zatvara veza s bazom podataka te vraća potvrda uspješnog ažuriranja recenzije.
+
+Dijagram slijeda za brisanje recenzije iz sustava:
+
+![Brisanje](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/9f021b03-ec6d-42ba-9613-4d8727c06dc1)
+
+Kod brisanja recenzije iz sustava Student prvo bira recenziju koju želi ukloniti te opciju brisanja recenzije. Nakon odabira opcije brisanja sustav mu prikazuje upit o uklanjanju odabrane recenzije, uspostavlja vezu s bazom te sprema podatke odabrane recenzije pomoću instance klase Recenzija. U slučaju potvrde brisanja sustav briše recenziju iz baze te vraća potvrdu o uspješnom brisanju odabrane recenzije.
 
 
+### **2.2.4 Dijagram aktivnosti _Stvaranje recenzije_**
