@@ -34,3 +34,32 @@ Opis slučaja korištenja _Stvaranje recenzije - unos recenzije_:
 | Stanje sustava nakon pojave iznimke | Recenzija nije unesena niti vidljiva u "RiziBizi"-u. |
 | Standardni proces | (1) Student odabire opciju unosa recenzije koja se nalazi u aplikaciji.  <br> (2) "RiziBizi" prikazuje obrazac za unos recenzije. <br> (3) Student unosi recenziju (od jedan do pet) te postoji opcionalni unos koji je komentar jela. <br> (4) "RiziBizi" prikazuje recenziju. <br> (5) Student provjerava svoju recenziju i odlučuje treba li istu mijenjati. <br> (6) Student traži pohranu podataka u sustav. <br> (7) "RiziBizi" sprema sve upisane podatke recenzije. <br> (8) Obrazac za unos podataka se zatvara. <br> (9) "RiziBizi" prikazuje poruku o uspješnom unosu podataka.  |
 | Alternativni procesi | **(1)** <br> (1-5) Kao i standardni proces. <br> (6*) Korisnik odustaje od unosa recenzije. <br> (7*-9*) "RiziBizi" zatvara obrazac recenzije bez ikakvih promjena unutar sustava s obzirom da je student odustao od unosa.<br>**(2)**<br> (1-2) Kao i standardni proces. <br> (3*) Student unosi recenziju za jelo koja već postoji. <br> (4-6) Kao i standardni proces. <br> (7*) "RiziBizi" vraća upozorenje koje studentu govori da je jelo već ocijenio. <br> (8-9*) Obrazac se zatvara kao i kod standardnog procesa no sustav ne prikazuje nikakvu potvrdu s obzirom da je unos bio neispravan i podatci nisu spremljeni. |
+
+Opis slučaja korištenja _Stvaranje recenzije - pregled recenzije:_
+
+| **Naziv** | **Opis** |
+|---------------------------------|----------------------|
+| Naziv | Pregled recenzija jela. |
+| Funkcija | Pregled recenzija studentu omogućuje pregled ocjena i komentara drugih studenata kao i pregled svojih ocjena i komentara za svako jelo koje se nalazi u ponudi u menzi. Pomoću ove operacije studenti mogu znati što očekivati od kojega jela. |
+| Sudionici | Studenti. |
+| Okidači | Studenti žele znati kvalitetu jela radi lakšeg planiranja i odlučivanja. |
+| Preduvjet | Student je prijavljen u "RiziBizi". |
+| Stanje sustava nakon uspješnog izvršenja | Studentu se prikazuju recenzije traženog jela. |
+| Iznimke | Traženo jelo ne postoji u ponudi jela. |
+| Stanje sustava nakon pojave iznimke | Studentu se ne mogu prikazati recenzije. |
+| Standardni procesi | (1) Korisnik odabire jelo čije recenzije želi vidjeti. <br> (2) "RiziBizi" prikazuje recenziju jela.  |
+| Alternativni procesi | **(1)**<br> (1*) Korisnik unosi jelo koje ne postoji u sustavu. <br> (2*) "RiziBizi" vraća poruku greške u kojoj piše kako traženo jelo ne postoji. |
+
+Opis slučaja korištenja _Stvaranje recenzije - ažuriranje recenzije:_
+| **Naziv** | **Opis** |
+|-------------------------|-----------------------|
+| Naziv | Ažuriranje recenzije. |
+| Funkcija | Ažuriranje recenzije postoji kao operacija s obzirom kako se, osim jela, i kvaliteta jela mijenja. Osim unosa i pregleda ažuriranje je jedna od temeljnih operacija pomoću koje se svaka recenzija (ocjena i komentar) može mijenjati u skladu s promjenama kvalitete jela u menzi. |
+| Sudionici | Studenti. |
+| Okidači | Okidač za promjenu recenzije jela je promjena mišljenja studenta ili kvalitete hrane. |
+| Preduvjet | Student mora biti prijavljen u "RiziBizi". Kako bi se recenzija mogla ažurirati ista mora već postojati u sustavu. |
+| Stanje nakon uspješnog izvršenja | Studentu se prikazuju sve njihove recenzije koje je "RiziBizi" zabilježio. |
+| Iznimke | Nije odabrana recenzija. |
+|Stanje sustava nakon pojave iznimke | Recenzija nije ažurirana. |
+| Standarni proces | (1) Student odabire jelo čiju recenziju planira mijenjati.<br> (2)"RiziBizi" sprema odabrano jelo. <br> (3) Student otvara obrazac za ažuriranje recenzije. <br> (4)"RiziBizi" prikazuje obrazac za ažuriranje recenzije.<br>(5)"RiziBizi" prikazuje recenziju odabranog jela. <br> (6) Student mijenja recenziju.<br>(7)"RiziBizi" prikazuje promjene recenzije. <br> (8)"RiziBizi" provjerava ispravnost ažuriranja. <br> (9) Student potvrđuje promjene. <br> (10)"RiziBizi" pohranjuje nove recenzije. <br>(11)"RiziBizi" zatvara obrazac za ažuriranje recenzije.<br> (12)"RiziBizi" prikazuje potvrdu o uspješnom ažuriranju recenzije.  |
+|Alternativni procesi| **(1)** <br> (1-5) Kao i standarni. <br>(6*) Student upisuje istu recenziju kao što je bila i prethodna za isto jelo. <br> (7*) "RiziBizi" vraća poruku greške. <br> (6-12) Kao i standardni proces (uz uvjet ispravnog unosa podataka). <br> **(2)** <br> (1-8) Kao i standardni proces. <br> (9*) Student odustaje od spremanja ažurirane recenzije. <br> (10-12)"RiziBizi" zatvara obrazac bez spremanja podataka. |
