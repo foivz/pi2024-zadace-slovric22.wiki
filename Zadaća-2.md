@@ -210,3 +210,17 @@ Student bira opciju generiranja pregleda. Nakon odabira pojavljuje popup prozor 
 
 ### **2.3.5 Dijagram klasa za _Generiranje pregleda povijesti zadnjih deset narudžbi studenta_**
 
+![KlasaA](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/43c67267-ff82-4afc-910a-1986a57e61cd)
+
+
+## **2.4 Kompletan dijagram klasa**
+
+Kompletan dijagram klasa spaja dijagrame klasa prethodno specificiranih slučajeva korištenja (sivom su označene klase _Generiranje pregleda povijesti zadnjih deset narudžbi studenta_, a plavom klase slučaja korištenja _Stvaranje narudžbe_):
+
+![Klase2](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/0dd0acc5-e7a1-4cda-acd1-9bf2fb4d0bc6)
+
+## **2.5 Kompletan model podataka (ERA dijagram)**
+
+![ERA](https://github.com/foivz/pi2024-zadace-slovric22/assets/162331911/243d1a49-a1e8-4de8-b32c-90e7077aaf15)
+
+U ERA modelu specifiranih slučajeva korištenja imamo četiri entiteta. Svaki pregled ima od jednu do deset narudžbi. Student je odgovoran za recenziranje jela, a pregled može vući podatke iz narudžbi i recenzija.
